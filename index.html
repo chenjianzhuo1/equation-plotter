@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线方程绘图工具</title>
+    <!-- 引入 ECharts 绘图库 (通过 CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📐 方程绘图工具</h1>
+        <div class="input-area">
+            <!-- 输入框：输入方程，例如：Math.sin(x) 或 x*x -->
+            <input type="text" id="equationInput" value="Math.sin(x)" placeholder="请输入方程，如 Math.sin(x)">
+            <button id="plotBtn">绘制图像</button>
+        </div>
+        <!-- 图表容器，ECharts 将绘制在此 -->
+        <div id="chartContainer"></div>
+        <div class="tips">
+            <p>💡 提示：使用 <code>Math.sin(x)</code>, <code>Math.cos(x)</code>, <code>x*x</code> 等。</p>
+            <p>✅ 支持：+, -, *, /, 括号, Math.pow, Math.sqrt 等</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
